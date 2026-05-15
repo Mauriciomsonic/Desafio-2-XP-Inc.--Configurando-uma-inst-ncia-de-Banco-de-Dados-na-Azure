@@ -1,0 +1,10 @@
+bash
+
+
+az sql server firewall-rule create \
+  --resource-group rg-bd-laboratorio \
+  --server srv-lab-mauricio-2026 \
+  --name AllowMyIP \
+  --start-ip-address <SEU-IP> \
+  --end-ip-address <SEU-IP>
+

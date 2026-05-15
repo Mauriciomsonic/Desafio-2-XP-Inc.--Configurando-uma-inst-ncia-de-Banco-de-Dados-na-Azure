@@ -1,0 +1,8 @@
+bash
+
+az sql db create \
+  --resource-group rg-bd-laboratorio \
+  --server srv-lab-mauricio-2026 \
+  --name db-lab-mauricio \
+  --service-objective S0
+

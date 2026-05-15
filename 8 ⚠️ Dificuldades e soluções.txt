@@ -1,0 +1,9 @@
+⚠️ Dificuldades e soluções
+
+Problema	Causa provável	Solução
+🚫 Falha de conexão	IP não liberado no firewall	Adicionar IP nas regras de firewall
+🔑 Login falhou		Credenciais incorretas	Verificar usuário e senha
+💸 Custo elevado		Tier inadequado		Revisar e ajustar SKU
+🐢 Performance lenta	Falta de índices		Analisar com Query Performance Insights
+🔒 Erro de TLS		Driver desatualizado	Atualizar ODBC para versão 18+
+📦 Nome indisponível	Servidor já existe		Adicionar sufixo único

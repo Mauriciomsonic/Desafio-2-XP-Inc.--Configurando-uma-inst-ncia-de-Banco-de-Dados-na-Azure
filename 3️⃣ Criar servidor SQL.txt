@@ -1,0 +1,8 @@
+bash
+
+az sql server create \
+  --name srv-lab-mauricio-2026 \
+  --resource-group rg-bd-laboratorio \
+  --location brazilsouth \
+  --admin-user adminmauricio \
+  --admin-password "SenhaForte@2026!"

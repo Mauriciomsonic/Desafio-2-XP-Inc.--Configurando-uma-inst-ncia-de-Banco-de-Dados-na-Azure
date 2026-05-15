@@ -1,0 +1,17 @@
+Conexão Python
+
+
+import pyodbc
+
+conn = pyodbc.connect(
+    'DRIVER={ODBC Driver 18 for SQL Server};'
+    'SERVER=srv-lab-mauricio-2026.database.windows.net;'
+    'DATABASE=db-lab-mauricio;'
+    'UID=adminmauricio;'
+    'PWD=SenhaForte@2026!;'
+    'Encrypt=yes;'
+)
+
+cursor = conn.cursor()
+cursor.execute("SELECT @@VERSION")
+print(cursor.fetchone()[0])

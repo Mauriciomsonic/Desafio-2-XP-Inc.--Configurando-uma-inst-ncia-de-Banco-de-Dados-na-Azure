@@ -1,0 +1,6 @@
+az sql db ltr-policy set \
+  --resource-group rg-bd-laboratorio \
+  --server srv-lab-mauricio-2026 \
+  --database db-lab-mauricio \
+  --weekly-retention P4W \
+  --monthly-retention P12M

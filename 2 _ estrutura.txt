@@ -1,0 +1,41 @@
+azure-database-lab/ ├── 📄 README.md # Este arquivo 
+├── 📁 docs/ # Documentação detalhada │ 
+├── 01-introducao.md # Conceitos fundamentais │ 
+├── 02-criacao-instancia.md # Passo a passo de criação │ 
+├── 03-seguranca.md # Configurações de segurança │ 
+├── 04-rede.md # Configurações de rede │ 
+├── 05-conexao.md # Conectando à instância │ 
+├── 06-boas-praticas.md # Boas práticas │ 
+├── 07-troubleshooting.md # Solução de problemas │
+ └── 08-otimizacao-custos.md # Otimização de custos 
+├── 📁 images/ # Capturas de tela │
+ ├── portal-azure.png │ 
+├── criacao-sql.png │ 
+└── firewall-config.png 
+├── 📁 scripts/ # Scripts úteis │
+ ├── create-database.sh # Script Azure CLI │ 
+├── setup-firewall.sh # Configuração de firewall │ 
+└── sample-queries.sql # Consultas de exemplo 
+├── 📁 examples/ # Exemplos práticos │ 
+├── python-connection.py │ 
+├── nodejs-connection.js │ 
+└── csharp-connection.cs 
+├── 📄 LICENSE # Licença do projeto 
+└── 📄 .gitignore # Arquivos ignorados
+
+
+
+---
+
+## 🚀 Passo a passo resumido
+
+### 1️⃣ Acessar o Portal Azure
+
+Acesse [portal.azure.com](https://portal.azure.com) e faça login.
+
+### 2️⃣ Criar grupo de recursos
+
+```bash
+az group create \
+  --name rg-bd-laboratorio \
+  --location brazilsouth

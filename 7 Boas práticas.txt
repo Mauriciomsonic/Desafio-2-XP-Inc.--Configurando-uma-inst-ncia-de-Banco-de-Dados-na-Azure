@@ -1,0 +1,31 @@
+ Para o passo a passo detalhado, consulte: docs/02-criacao-instancia.md
+
+🔐 Segurança
+-Use Microsoft Entra ID para autenticação
+-Habilite MFA para administradores
+-Aplique princípio do menor privilégio
+-Ative auditoria e Microsoft Defender for SQL
+-Use Private Endpoints em produção
+-Mantenha TLS 1.2 ou superior
+
+💰 Custos
+
+-Escolha o tier adequado ao workload
+-Use Serverless para cargas intermitentes
+-Configure alertas de orçamento
+-Remova recursos não utilizados
+-Considere Reserved Capacity para produção
+
+🚀 Performance
+
+-Habilite automatic tuning
+-Use Query Performance Insights
+-Crie índices apropriados
+-Monitore DTU/vCore continuamente
+
+ Governança
+
+-Aplique tags consistentes
+-Use padrão de nomenclatura uniforme
+-Implemente RBAC em todos os níveis
+-Documente arquitetura e decisões
